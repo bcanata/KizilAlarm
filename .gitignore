@@ -1,0 +1,5 @@
+# Arduino / ESP32 derleyici çıktısı
+build/
+
+# macOS
+.DS_Store
